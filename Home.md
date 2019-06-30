@@ -6,7 +6,7 @@ This repository uses to work with Plato robot and to test SLAM, navigation, cont
 
 ### OS requirement
 
-  Ubuntu 16.04
+  Ubuntu 18.04
 
 ### ROS requirement
 
